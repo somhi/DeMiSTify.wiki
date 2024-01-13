@@ -1,0 +1,97 @@
+## MiSTer Wiki
+### [Donate](Donate)
+User Manual
+---
+* Tutorials and Reference
+  * [FAQ](Frequently-Asked-Questions)
+  * [Videos](External-Videos)
+  * [Articles](External-Articles)
+* Welcome to MiSTer
+  * [What you will need](How-to-start-with-MiSTer)
+  * [Setup Guide](Setup-Guide)
+  * [INI file](Configuration-Files)
+  * [Using MiSTer](Using-MiSTer)
+  * [Core Status](Core-Status)
+  * [Core Paths](Core-Paths)
+  * [Why FPGA?](Why-FPGA)
+  * [What about Lag?](Lag-Explained)
+  * [Discussion](http://www.MiSTerFPGA.org)
+* Inputs
+  * [Input devices](Input-devices)
+  * [Choosing devices](Selecting-Input-Devices)
+  * [Joystick mapping](Main-Joystick-Mapping)
+  * [Multi Button](Multi-Button-Mapping)
+  * [Bluetooth](Bluetooth)
+  * [Keyboard Handling](Keyboard)
+  * [DIY Arcade Input](Simple-and-cheap-arcade-2-player-input-device)
+* Network Communications
+  * [WiFi](WiFi-setup)
+  * [FTP, SSH/SFTP](Network-access)
+  * [Samba / Windows Network Shares](Samba)
+  * [Internet for Amiga/ao486](Internet-and-console-connection-from-supported-cores)
+  * [Console connection (Serial UART)](Console-connection)
+* Extra Features
+  * [Cheat Engine](Cheat-Engine)
+  * [Video Filters](HDMI-Scaler-Custom-Filter-Coefficients)
+  * [Audio Filters](Audio-Filters)
+  * [Screenshots](Screenshot-Feature)
+  * [Desktop Linux](Desktop-Linux)
+  * [MIDI](USB-MIDI-with-the-Minimig-and-ao486-Cores)
+  * [Customizing your setup](Customizing)
+  * [Arcade Roms and MRA files](Arcade-Roms-and-MRA-files)
+  * [Loading games via MGL files](Loading-games-via-MGL-files)
+  * [Creating CRT modelines](THORR%E2%80%99S-CRT-MODELINE-CREATION-GUIDE)
+
+Add-Ons
+---
+* [Addons overview](Addons-Overview)
+* [How to get boards?](How-to-get-your-own-addon-boards)
+* [SDRAM Board](SDRAM-Board)
+  * [ Assembly (DIY) ](SDRAM-Board-Assembly-(DIY))
+  * [ Cores that use SDRAM ](Cores-that-use-SDRAM)
+* [IO Board](IO-Board)
+  * [ Assembly (DIY) ](IO-Board-Assembly-(DIY))
+  * [ Secondary SD card ](Secondary-SD-card)
+  * [ User Port (Serial I/O) ](User-Port-(Serial-IO))
+* [Direct Video](Direct-Video)
+* [Analog video output compatibility](Analog-video-output-compatibility)
+* [Using CRT TVs & monitors](MiSTer-CRT-Guide)
+* [RTC board](RTC-board)
+  * [ Assembly (DIY) ](RTC-Board-Assembly-(DIY))
+  * [ Core support ](Cores-supporting-RTC)
+* [USB Hub](USB-Hub-daughter-board)
+  * [ USB Hub Assembly (DIY) ](USB-Hub-Assembly-(DIY))
+* [ADC-in (Audio/Tape input)](ADC-in-(Audio-Tape-input))
+  * [ Core support ](Cores-Supporting-ADC)
+* Case
+  * [3D-printed (DIY)](MiSTer-case)
+  * [Pi-Top (v1)](Pi-Top-v1)
+* [Unofficial Addons](Unofficial-Add-Ons)
+  * [Second-Screen Projects](Unofficial-Second-Screen-Projects)
+  * [IO (User-Port) Addons](Unofficial-IO-Addons)
+  * [Software Addons](Unofficial-Software-Addons)
+  
+FPGA Cores
+---
+[List of MiSTer cores](Cores)
+
+### Development
+---
+* [Template core](https://github.com/MiSTer-devel/Template_MiSTer)
+* [Core porting notes](Core-porting-notes)
+* [Core configuration string](Core-configuration-string)
+* [emu Top Level of a MiSTer core](emu---Top-Level-of-a-MiSTer-core)
+   * [sys - hps_io](SYS---HPS-IO)
+   * [sys - video_freak](sys---video_freak)
+   * [sys - video_mixer](sys---video_mixer)
+   * [sys - arcade_video](sys---arcade_video)
+* [USB Blaster (Debugging)](USB-Blaster-(debugging))
+* [Compiling for ARM](ARM-cross-compiling)
+* [Compiling the Linux Kernel for MiSTer](Compiling-the-Linux-kernel-for-MiSTer)
+* [Compiling the u-boot boot loader for MiSTer](Compiling-the-boot-loader-for-MiSTer)
+* [Core Component & Feature Usage](Core-Component-&-Feature-Usage)
+* [DDR Usage](DDR-Usage)
+* [Savestates](https://github.com/MiSTer-devel/Wiki_MiSTer/wiki/Savestates)
+* [Analog Simulation](Analog-Simulation)
+   * [MiSTer Discrete](https://github.com/jopdorp/MiSTer-Discrete)
+   * [Developer Journey: Head On](Developer-journey%3A-Implementing-the-Head-On-sound-PCB)
