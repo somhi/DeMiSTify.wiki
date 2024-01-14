@@ -5,9 +5,10 @@ General
 * [DeMiSTifying a MiST core](DeMiSTifying-a-MiST-core) 
 
 
-Others
+Vivado targets
 ---
 * [Add ZXTRES target](Add-ZXtres-target)
+* [Vivado common errors](Vivado-common-errors)
 
 
 ## Older versions
