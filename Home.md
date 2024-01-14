@@ -14,6 +14,7 @@ Vivado targets
 ---
 
 * [Add ZXTRES target](Add-ZXtres-target)
+* [Vivado porting notes](Vivado-porting-notes)
 * [Vivado common errors](Vivado-common-errors)
 
 
