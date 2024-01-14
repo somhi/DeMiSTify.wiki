@@ -1,4 +1,4 @@
-# Welcome to the DeMiSTify wiki!
+# Welcome to the DeMiSTify unofficial wiki!
 
 #### This wiki is not official. I just dump here all I know about DeMiSTify
 
