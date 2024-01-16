@@ -2,7 +2,9 @@
 
 #### This wiki is not official. I just dump here all I know about DeMiSTify
 
-[DeMiSTify](https://github.com/robinsonb5/DeMiSTify)  is support code intended to assist in the porting of MiST FPGA cores to other target boards (Copyright (c) 2021 by Alastair M. Robinson).
+[DeMiSTify](https://github.com/robinsonb5/DeMiSTify)  (Copyright (c) 2021 by Alastair M. Robinson) is a great resource to support porting MiST cores to those boards without an external processor or micro-controller.
+
+Basically DeMiSTify generates a minimal MiST firmware to be fitted in BRAM and adds a softCPU [controller](https://github.com/robinsonb5/EightThirtyTwo) into the core to be ported that manages everything as does the SAMD controller of the MIST (OSD, SD card access, joystick & keyboard & mouse controls, and passes everything to the FPGA core).
 
 General
 ---
