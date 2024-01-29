@@ -10,6 +10,7 @@ General
 ---
 
 * [DeMiSTifying a MiST core](DeMiSTifying-a-MiST-core) 
+* [Port-to-already-Demistified-Core](Port-to-already-Demistified-Core)
 
 
 Vivado targets
